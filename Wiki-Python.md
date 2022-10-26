@@ -13,8 +13,8 @@ println('maior 29.9 - Obeso')
 
 ```
 ##
-## Para o Linux:
-<strong>x_Freeze</strong> [^1]
+## Para o Linux
+<i>Pacote <strong>x_Freeze</strong></i> (Footline Ref.: 1)
 
 Instalação do pacote:
 * ```pip install cx_Freeze```
@@ -44,7 +44,7 @@ yan@linux-flrj:~/imc/calculadora-imc>
 
 
 ## Para o Windows:
-<strong>pyinstalller</strong> [^2]
+<i>Pacote <strong>pyinstalller</strong></i> (Footline Ref.: 2)
 
 Instalação do pacote:
 * ```pip install pyinstaller```
@@ -56,10 +56,10 @@ Saída esperada:
 * ```imc.exe```
 
 ---
-Refs.:
-[^1]: Linux <strong>x_Freeze</strong> :
+Footline Refs.:
+
+1. Linux <strong>x_Freeze</strong>
 [ALURA](https://www.alura.com.br/artigos/criando-um-executavel-a-partir-de-um-programa-python)
 
-[^2]: Windows <strong>pyinstaller</strong> :
-[HASHTAGTREINAMENTOS](
-https://www.hashtagtreinamentos.com/arquivo-executavel-python?gclid=Cj0KCQjwqc6aBhC4ARIsAN06NmNM1X9DDkTDFJLiLAxtMviabn5dPDyabWBFlkYcCoid9VEBxbtGKMIaAn77EALw_wcB)
+2. Windows <strong>pyinstaller</strong>
+[HASHTAGTREINAMENTOS](https://www.hashtagtreinamentos.com/arquivo-executavel-python?gclid=Cj0KCQjwqc6aBhC4ARIsAN06NmNM1X9DDkTDFJLiLAxtMviabn5dPDyabWBFlkYcCoid9VEBxbtGKMIaAn77EALw_wcB)
