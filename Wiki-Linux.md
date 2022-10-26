@@ -1,4 +1,4 @@
-#Comandos básicos
+# Comandos básicos
 <em>Não esquecer...</em>
 
 | COMANDO | RESULTADO |
