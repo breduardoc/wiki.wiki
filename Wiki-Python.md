@@ -13,7 +13,9 @@ println('maior 29.9 - Obeso')
 
 ```
 ##
-## Para o Linux: <strong>x_Freeze[^1]</strong>
+## Para o Linux:
+<strong>x_Freeze</strong> [^1]
+
 Instalação do pacote:
 * ```pip install cx_Freeze```
 
@@ -41,7 +43,9 @@ yan@linux-flrj:~/imc/calculadora-imc>
 
 
 
-## Para o Windows: <strong>pyinstalller[^2]</strong>
+## Para o Windows:
+<strong>pyinstalller</strong> [^2]
+
 Instalação do pacote:
 * ```pip install pyinstaller```
 
@@ -51,8 +55,8 @@ Compilando via terminal:
 Saída esperada:
 * ```imc.exe```
 
-##
-### Refs.:
+---
+Refs.:
 [^1]: Linux <strong>x_Freeze</strong> :
 [ALURA](https://www.alura.com.br/artigos/criando-um-executavel-a-partir-de-um-programa-python)
 
