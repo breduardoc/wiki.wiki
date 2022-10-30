@@ -22,6 +22,7 @@
 | top -p | Lista os processos e estado da cpu |
 | sudo netstat -anp \| less | Saber qual processo é dono de qual porta |
 | netstat -an \| grep ESTAB \| wc | Quantia de conexões de rede no host |
+| nautilus (optional installed application) | Explorador de arquivos, alterar permissões |
 ---
 ## Como Habilitar o Subsistema Linux no Win10
 - 1 - Ativar Modo Desenvolvedor
